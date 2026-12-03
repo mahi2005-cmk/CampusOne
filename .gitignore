@@ -1,0 +1,24 @@
+# Dependencies (npm install se dobara ban jaate hain)
+node_modules/
+
+# Environment variables - secrets kabhi commit nahi honge
+.env
+.env.*
+!.env.example
+
+# Build output
+dist/
+build/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# User uploaded files (private documents, PDFs, receipts)
+backend/uploads/
+
+# OS files
+Thumbs.db
+Desktop.ini
+.DS_Store
